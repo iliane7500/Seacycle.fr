@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SeaCycle – Application de dépollution littorale</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f5f7fa;
+      color: #1f2937;
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(135deg, #0ea5e9, #0284c7);
+      color: white;
+      padding: 70px 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.8rem;
+    }
+    header p {
+      max-width: 800px;
+      margin: 20px auto 0;
+      font-size: 1.15rem;
+    }
+    section {
+      padding: 60px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    h2 {
+      color: #0284c7;
+      margin-bottom: 15px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+      margin-top: 30px;
+    }
+    .card {
+      background: white;
+      padding: 30px;
+      border-radius: 16px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    }
+    footer {
+      background: #0f172a;
+      color: #cbd5f5;
+      text-align: center;
+      padding: 30px 15px;
+      font-size: 0.9rem;
+    }
+    .cta {
+      text-align: center;
+      margin-top: 50px;
+    }
+    .cta a {
+      background: #0ea5e9;
+      color: white;
+      padding: 16px 34px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 1rem;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>SeaCycle</h1>
+  <p>
+    SeaCycle est une application mobile innovante qui lutte contre la pollution plastique des littoraux, des plages et des zones portuaires en valorisant les déchets marins.
+  </p>
+</header>
+
+<section>
+  <h2>Le concept</h2>
+  <p>
+    SeaCycle s’adresse aux citoyens et aux professionnels de la mer, notamment les pêcheurs, afin de les encourager à collecter les déchets plastiques et les filets de pêche usés ou abandonnés. Le projet repose sur une approche incitative, accessible et écologique.
+  </p>
+</section>
+
+<section>
+  <h2>Comment fonctionne l’application ?</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Collecte</h3>
+      <p>
+        Les utilisateurs ramassent des déchets plastiques ou des filets de pêche sur les plages et dans les ports, puis les photographient directement via l’application SeaCycle.
+      </p>
+    </div>
+    <div class="card">
+      <h3>Analyse par l’IA</h3>
+      <p>
+        L’intelligence artificielle analyse les images afin d’identifier le type de matériau, d’estimer la quantité collectée et d’enregistrer automatiquement la localisation GPS.
+      </p>
+    </div>
+    <div class="card">
+      <h3>Tri intelligent</h3>
+      <p>
+        Selon l’état du déchet, l’IA détermine s’il doit être orienté vers un bac de tri propre ou un bac de tri sale, optimisant ainsi le recyclage.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Logistique et recyclage</h2>
+  <p>
+    Une équipe logistique est alertée afin de récupérer les déchets collectés. Ceux-ci sont ensuite acheminés vers un centre de traitement où ils sont stockés, triés, granulés et intégrés dans des filières de recyclage ou de réemploi.
+  </p>
+</section>
+
+<section>
+  <h2>Système de récompenses</h2>
+  <p>
+    Les utilisateurs gagnent des points en fonction de la quantité et de la qualité des matériaux collectés. Ces points peuvent être convertis en bons d’achat, réductions ou en euros, renforçant l’aspect incitatif du projet.
+  </p>
+</section>
+
+<section>
+  <h2>Objectifs du projet</h2>
+  <p>
+    SeaCycle vise à réduire durablement la pollution plastique des littoraux, à valoriser les déchets marins et à encourager l’engagement écologique des citoyens et des professionnels de la mer.
+  </p>
+
+  <div class="cta">
+    <a href="#">Application bientôt disponible</a>
+  </div>
+</section>
+
+<footer>
+  © 2026 – SeaCycle • Application de dépollution littorale et innovation écologique
+</footer>
+
+</body>
+</html>
